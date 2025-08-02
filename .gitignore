@@ -351,5 +351,11 @@ api-keys.json
 !live_configs/bybit_default.json
 live_configs/*
 configs/live/multigrid.json
+
 # Reports
 reports/*
+
+# Optimize Results
+optimize_results/*
+
+caches/*

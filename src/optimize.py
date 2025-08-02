@@ -57,6 +57,7 @@ from procedures import (
     utc_ms,
 )
 from downloader import add_all_eligible_coins_to_config
+from notifications import notify
 from copy import deepcopy
 from main import manage_rust_compilation
 import numpy as np
@@ -1164,6 +1165,8 @@ async def main():
         print(logbook)
 
         logging.info(f"Optimization complete.")
+        notify('Optimization complete.')
+
 
     except Exception as e:
         logging.error(f"An error occurred: {e}")
@@ -1178,6 +1181,7 @@ async def main():
             pool.close()
             pool.terminate()
             pool.join()
+
 
         # Remove shared memory files (including BTC/USD)
         if "shared_memory_files" in locals():

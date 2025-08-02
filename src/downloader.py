@@ -46,6 +46,7 @@ from procedures import (
     get_file_mod_utc,
     get_first_timestamps_unified,
 )
+from notifications import notify
 
 # ========================= CONFIGURABLES & GLOBALS =========================
 
@@ -1619,6 +1620,8 @@ async def main():
         for om in oms.values():
             if om.cc:
                 await om.cc.close()
+
+        notify(f"Download of coins is done")
 
 
 if __name__ == "__main__":
