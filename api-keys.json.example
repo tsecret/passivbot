@@ -8,6 +8,10 @@
         "hyperliquid": "https://app.hyperliquid.xyz/join/PASSIVBOT",
         "defx": "https://app.defx.com/join/4DKR14"
     },
+    "telegram": {
+      "bot_api_key": "",
+      "self_chat_id": ""
+    },
     "binance_01" : {
         "exchange": "binance",
         "key": "key",
